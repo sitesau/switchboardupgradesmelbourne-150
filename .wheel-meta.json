@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1190,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesmelbourne-150",
+  "project": "switchboard-upgrades-melbourne-f7440e3724f72db1e30c300cba802c4f",
+  "parent_t1_ref": "switchboardupgradesmelbourne-005",
+  "node_role": "buffer",
+  "money_target": "switchboardupgradesmelbourne.au",
+  "primary_kw": "switchboard upgrades melbourne",
+  "intended_url": "http://switchboard-upgrades-melbourne-f7440e3724f72db1e30c300cba802c4f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "5eafdb18153f94e7",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/switchboard-upgrades-melbourne/",
+      "anchor": "switchboard upgrades melbourne explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
